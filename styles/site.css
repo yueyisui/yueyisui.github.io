@@ -188,6 +188,12 @@ ul {
   margin-bottom: 22px;
 }
 
+.publication-year {
+  margin: 26px 0 12px;
+  color: var(--heading);
+  font-size: 1.12rem;
+}
+
 .citation {
   color: var(--text);
 }
