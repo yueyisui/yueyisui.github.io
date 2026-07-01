@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Profile avatar placeholder</title>
+  <desc id="desc">A simple gray academic profile avatar.</desc>
+  <rect width="320" height="320" fill="#f0f2f3"/>
+  <circle cx="160" cy="132" r="54" fill="#aab2b7"/>
+  <path d="M64 286c11-58 50-88 96-88s85 30 96 88" fill="#aab2b7"/>
+  <circle cx="160" cy="160" r="154" fill="none" stroke="#fff" stroke-width="12"/>
+</svg>
